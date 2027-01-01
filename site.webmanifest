@@ -1,0 +1,14 @@
+{
+  "name": "Daygreet",
+  "short_name": "Daygreet",
+  "description": "The day, the plan and a few words from you, on your parent's TV or tablet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#F7CB62",
+  "theme_color": "#F7CB62",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512-full.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

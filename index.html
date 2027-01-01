@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daygreet: a screen for your parent, run from your phone</title>
+<meta name="description" content="Daygreet puts the day, the plan, your photos and a few words on a parent's TV or tablet. Run it from your phone and see when “I saw it” was pressed.">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://daygreet.sundrywright.com/"> <!-- nosemgrep: html.security.audit.missing-integrity.missing-integrity -- a link to a page of this site, nothing is loaded from it -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daygreet: say good morning from anywhere">
+<meta property="og:description" content="The day, the plan and a few words from you, on your parent's TV or tablet. Run from your phone.">
+<meta property="og:url" content="https://daygreet.sundrywright.com/">
+<meta property="og:site_name" content="Daygreet">
+<meta property="og:image" content="https://daygreet.sundrywright.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A tablet on a kitchen counter showing Monday, December 28, the day's plan and a family photo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daygreet: say good morning from anywhere">
+<meta name="twitter:description" content="The day, the plan and a few words from you, on your parent's TV or tablet. Run from your phone.">
+<meta name="twitter:image" content="https://daygreet.sundrywright.com/img/og.png">
+<meta name="theme-color" content="#F7CB62">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="alternate icon" href="img/icon-96.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="atkinson.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="digits.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<noscript><style>.seg, .phone .btn, .phone textarea, .phone label, .try { display: none !important; }</style></noscript>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the page</a>
+
+<main id="main">
+<div class="hero" id="hero" data-part="morning">
+<div class="frame">
+  <header class="bar">
+    <a class="brand" href="./"><svg role="img" aria-label="Daygreet" viewBox="0 0 1390 318"><g transform="translate(-47 -107)"><path d="M136 334A120 120 0 0 1 376 334A20 20 0 0 1 356 354H206L152 412C146 418 136 414 136 405Z" fill="currentColor"/><path d="M107.1 267.7L68.7 250.6M167.2 197.3L144.3 162.1M256.0 171.0L256.0 129.0M344.8 197.3L367.7 162.1M404.9 267.7L443.3 250.6" fill="none" stroke="currentColor" stroke-width="42" stroke-linecap="round"/></g><g fill="currentColor"><path transform="translate(462.0 247) scale(0.22600 -0.22600)" d="M60.1 0V668H273Q358.4 668 428.8 650.1Q499.1 632.2 550 592.8Q600.8 553.4 628.3 489.8Q655.9 426.2 655.9 334.2Q655.9 240.6 628.1 176.5Q600.2 112.4 548.8 73.5Q497.4 34.6 427.6 17.3Q357.9 0 273 0ZM206.1 122.9H275.1Q324.6 122.9 366.7 131.6Q408.9 140.2 439.8 162.8Q470.8 185.3 488.1 226.9Q505.4 268.4 505.4 334.2Q505.4 399.8 488.1 441.6Q470.8 483.5 439.4 506.4Q408.1 529.4 366.3 538.1Q324.6 546.8 275.1 546.8H206.1Z"/><path transform="translate(613.4 247) scale(0.22600 -0.22600)" d="M195.9 -12Q148.9 -12 109.8 5.7Q70.7 23.4 47.6 55.7Q24.5 88.1 24.5 133.1Q24.5 192.1 65.9 228.1Q107.3 264.1 183 283.7Q258.7 303.2 359.8 310.8V325.5Q359.8 369.6 336 391.1Q312.1 412.6 266.9 412.6Q233.1 412.6 208.6 397Q184.1 381.4 176.1 350.3L56.9 392.1Q80.1 443.4 136.5 476.2Q192.9 508.9 272.9 508.9Q379.9 508.9 436.3 461.4Q492.6 413.9 492.6 303V192.7Q492.6 159 494.7 122.7Q496.8 86.3 500.9 54.3Q505 22.4 509.8 0H380.8L362.4 61.5Q335.8 22.9 293.4 5.4Q251.1 -12 195.9 -12ZM245.7 85.1Q278.4 85.1 304.3 95.8Q330.2 106.6 345 132.6Q359.8 158.6 359.8 204V225.1Q269.4 218.4 219.5 200.3Q169.5 182.2 169.5 142.4Q169.5 116.5 190.7 100.8Q211.9 85.1 245.7 85.1Z"/><path transform="translate(734.1 247) scale(0.22600 -0.22600)" d="M65.7 -162V-58.8H101.8Q131.8 -58.8 148.5 -55.8Q165.2 -52.8 175.4 -42.6Q185.6 -32.4 192.9 -11.3L197.9 2.2L10 496H159.7L262.3 173.1L361.6 496H511.3L324.3 -4.1Q307.2 -49.8 290.4 -80.5Q273.6 -111.1 251.8 -129.2Q230.1 -147.2 198.9 -154.6Q167.7 -162 122.5 -162Z"/><path transform="translate(847.8 247) scale(0.22600 -0.22600)" d="M292.3 -200.9Q251.5 -200.9 209.9 -190.7Q168.2 -180.4 132.9 -155.2Q97.5 -130 76.4 -87.4L190.9 -39.6Q204.3 -63.7 230.1 -78.8Q255.9 -93.8 296.7 -93.8Q323.1 -93.8 346.7 -84.6Q370.2 -75.3 385.1 -52.6Q399.9 -29.9 399.9 9V95.6Q369.6 55.8 328.8 36.1Q287.9 16.3 242.8 16.3Q188.6 16.3 139.8 45.2Q90.9 74.1 60.2 128.4Q29.5 182.7 29.5 258.4Q29.5 344.1 60.2 399.5Q90.9 454.9 138.9 482.3Q186.9 509.7 238.7 509.7Q287.9 509.7 330.4 488.2Q372.9 466.7 399.9 426.1L420.5 496H538.4V31.6Q538.4 -49.9 507.7 -101.3Q477.1 -152.7 421.7 -176.8Q366.2 -200.9 292.3 -200.9ZM290.6 125.3Q322.1 125.3 347.9 138Q373.7 150.7 389.5 180.8Q405.4 210.9 405.4 261.7Q405.4 313.3 389.5 343.4Q373.7 373.4 347.9 386.5Q322.1 399.5 290.6 399.5Q242.6 399.5 208.7 366.6Q174.9 333.7 174.9 264.9Q174.9 195.4 208.7 160.3Q242.6 125.3 290.6 125.3Z"/><path transform="translate(977.7 247) scale(0.22600 -0.22600)" d="M56.6 0V496H165.5L192.5 404.8Q208.9 442.9 231.9 466.2Q255 489.6 286.1 500Q317.1 510.5 355.7 508.9V369.1Q301.5 374.8 266.1 363Q230.6 351.3 213.2 321.7Q195.8 292 195.8 243.1V0Z"/><path transform="translate(1058.6 247) scale(0.22600 -0.22600)" d="M296.1 -12Q216.4 -12 156.3 20.1Q96.2 52.1 62.9 111Q29.5 169.9 29.5 250.2Q29.5 329.2 65.2 387.2Q100.8 445.1 160.2 477Q219.6 508.9 290.8 508.9Q351.4 508.9 399.7 486.6Q447.9 464.3 481.1 424Q514.2 383.7 529.8 329.2Q545.3 274.8 540.5 211.2H167.1Q172.7 180.1 185.1 158.6Q197.6 137.2 214.9 123.7Q232.2 110.1 252.4 103.9Q272.6 97.7 292.8 97.7Q329.1 97.7 355.2 108.8Q381.2 119.9 395.8 137L509.3 96.7Q472.6 42.4 415.7 15.2Q358.7 -12 296.1 -12ZM166.4 298.5H409.3Q407.6 331.1 392.2 354.5Q376.7 378 351.7 390.8Q326.7 403.6 294.1 403.6Q265.1 403.6 238.3 393.4Q211.5 383.3 192.9 360.5Q174.2 337.7 166.4 298.5Z"/><path transform="translate(1181.8 247) scale(0.22600 -0.22600)" d="M296.1 -12Q216.4 -12 156.3 20.1Q96.2 52.1 62.9 111Q29.5 169.9 29.5 250.2Q29.5 329.2 65.2 387.2Q100.8 445.1 160.2 477Q219.6 508.9 290.8 508.9Q351.4 508.9 399.7 486.6Q447.9 464.3 481.1 424Q514.2 383.7 529.8 329.2Q545.3 274.8 540.5 211.2H167.1Q172.7 180.1 185.1 158.6Q197.6 137.2 214.9 123.7Q232.2 110.1 252.4 103.9Q272.6 97.7 292.8 97.7Q329.1 97.7 355.2 108.8Q381.2 119.9 395.8 137L509.3 96.7Q472.6 42.4 415.7 15.2Q358.7 -12 296.1 -12ZM166.4 298.5H409.3Q407.6 331.1 392.2 354.5Q376.7 378 351.7 390.8Q326.7 403.6 294.1 403.6Q265.1 403.6 238.3 393.4Q211.5 383.3 192.9 360.5Q174.2 337.7 166.4 298.5Z"/><path transform="translate(1305.0 247) scale(0.22600 -0.22600)" d="M249.4 0Q191.1 0 157 10.3Q123 20.6 108.6 50.5Q94.3 80.3 94.3 137V389.2H11.9V496H94.3V620H233.5V496H340.6V389.2H233.5V172.1Q233.5 135.8 246.2 125.2Q259 114.6 295.1 114.6H340.6V0Z"/></g></svg></a>
+    <nav aria-label="Main"><a class="wide" href="#monday">How it helps</a><a class="wide" href="#limits">What it won’t do</a><a class="wide" href="#privacy">Privacy</a><a href="#price">Price</a><a href="support.html">Help</a></nav>
+  </header>
+  <div class="say" id="start" tabindex="-1">
+    <h1>Say good morning from anywhere.</h1>
+    <p><strong>A day screen for your parent’s TV or tablet, run from your phone.</strong> It shows what day it is, what’s planned, your photos and a few words from you.</p>
+    <p class="free"><strong>Free to try on her Wi-Fi</strong>, as long as you like. No box to buy. <a href="mailto:daygreet@sundrywright.com?subject=Daygreet%3A%20tell%20me%20when%20it%E2%80%99s%20out">Tell me when it’s out</a></p>
+    <p class="try"><strong>Try it below.</strong> Send a message from the phone, then press “I saw it” on her screen.</p>
+  </div>
+  <div class="stage"><div class="set">
+    <svg class="scene" viewBox="0 0 1600 900" aria-hidden="true" focusable="false">
+<defs>
+<clipPath id="glass"><rect x="1092" y="82" width="376" height="346" rx="4"/></clipPath>
+<pattern id="tile" width="88" height="44" patternUnits="userSpaceOnUse" y="568"><path d="M0 43.5H88M43.5 0V44" stroke="var(--grout)" stroke-width="2" fill="none"/></pattern>
+</defs>
+<rect x="-1400" y="-200" width="4400" height="900" fill="var(--wall)"/>
+<rect x="-1400" y="568" width="4400" height="132" fill="var(--tilebg)"/>
+<rect x="-1400" y="568" width="4400" height="132" fill="url(#tile)"/>
+<rect x="-1400" y="560" width="4400" height="9" fill="var(--trim)"/>
+<!-- light from the window -->
+<path class="beam" d="M1092 428L1468 428L980 700L380 700Z" fill="var(--beam)"/>
+<!-- window -->
+<rect x="1068" y="58" width="424" height="394" rx="8" fill="var(--frame)"/>
+<g clip-path="url(#glass)">
+<rect x="1092" y="82" width="376" height="346" fill="var(--sky)"/>
+<rect x="1092" y="250" width="376" height="180" fill="var(--haze)" opacity=".6"/>
+<g class="stars" fill="#FFF1D0"><circle cx="1130" cy="120" r="2.4"/><circle cx="1188" cy="166" r="1.8"/><circle cx="1240" cy="108" r="2.6"/><circle cx="1318" cy="150" r="1.8"/><circle cx="1424" cy="196" r="2.4"/><circle cx="1160" cy="226" r="1.6"/><circle cx="1440" cy="112" r="1.8"/><circle cx="1282" cy="206" r="1.6"/></g>
+<g class="orb"><circle cx="1280" cy="330" r="86" fill="var(--glow)" opacity=".35"/><circle cx="1280" cy="330" r="50" fill="var(--sun2)"/></g>
+<path d="M1060 356C1130 300 1200 316 1262 346S1400 322 1500 336V440H1060Z" fill="var(--hill1)"/>
+<path d="M1060 392C1150 352 1230 396 1310 384S1430 352 1500 372V440H1060Z" fill="var(--hill2)"/>
+<g><rect x="1395" y="306" width="10" height="90" fill="var(--trunk)"/><path d="M1400 212C1436 212 1452 246 1444 268C1462 288 1450 326 1420 328H1382C1350 326 1340 290 1358 268C1350 244 1366 212 1400 212Z" fill="var(--tree)"/><path d="M1400 212C1436 212 1452 246 1444 268C1462 288 1450 326 1420 328H1404C1432 300 1428 250 1400 212Z" fill="var(--treelit)"/></g>
+<g><rect x="1138" y="352" width="58" height="42" fill="var(--house)"/><path d="M1130 354L1167 324L1204 354Z" fill="var(--roof)"/><rect x="1160" y="366" width="14" height="14" fill="var(--pane)"/></g>
+</g>
+<rect x="1273" y="82" width="14" height="346" fill="var(--frame)"/><rect x="1092" y="240" width="376" height="12" fill="var(--frame)"/>
+<path d="M1287 82h5v158h-5zM1287 252h5v176h-5z" fill="#000" opacity=".08"/>
+<!-- curtain -->
+<path d="M1040 40H1520V108C1500 126 1480 126 1460 108C1440 126 1420 126 1400 108C1380 126 1360 126 1340 108C1320 126 1300 126 1280 108C1260 126 1240 126 1220 108C1200 126 1180 126 1160 108C1140 126 1120 126 1100 108C1080 126 1060 126 1040 108Z" fill="var(--cloth)"/>
+<path d="M1100 40V108M1160 40V108M1220 40V108M1280 40V108M1340 40V108M1400 40V108M1460 40V108" stroke="var(--clothfold)" stroke-width="5" stroke-linecap="round"/>
+<rect x="1026" y="30" width="508" height="13" rx="6.5" fill="var(--rod)"/>
+<!-- sill and plant -->
+<rect x="1046" y="450" width="468" height="24" rx="5" fill="var(--frame)"/><rect x="1056" y="474" width="448" height="8" fill="#000" opacity=".12"/>
+<g><path d="M1432 384C1408 352 1404 330 1408 312C1430 326 1440 350 1438 384ZM1440 384C1436 340 1446 312 1462 296C1474 326 1466 360 1448 384ZM1446 386C1462 356 1482 346 1500 346C1496 372 1476 388 1450 392ZM1430 388C1410 366 1392 362 1376 366C1384 388 1406 396 1430 394Z" fill="var(--leaf)"/><path d="M1440 384C1450 350 1458 326 1462 296C1474 326 1466 360 1448 384ZM1446 386C1466 370 1484 356 1500 346C1496 372 1476 388 1450 392Z" fill="var(--leaflit)"/><path d="M1402 388H1478L1468 446Q1467 451 1461 451H1419Q1413 451 1412 446Z" fill="var(--pot)"/><path d="M1452 388H1478L1468 446Q1467 451 1461 451H1444Z" fill="var(--potlit)"/><rect x="1396" y="382" width="88" height="13" rx="4" fill="var(--potlit)"/></g>
+<!-- lamp: the half sun of the logo, upside right over the counter -->
+<path class="cone" d="M842 214L1022 214L1230 700H634Z" fill="var(--cone)"/>
+<rect x="929" y="-200" width="6" height="322" fill="var(--rod)"/><path d="M842 208A90 90 0 0 1 1022 208Q1022 218 1012 218H852Q842 218 842 208Z" fill="var(--lamp)"/><path d="M932 118A90 90 0 0 1 1022 208Q1022 218 1012 218H978C984 176 966 138 932 118Z" fill="var(--lamplit)"/><rect x="916" y="106" width="32" height="18" rx="7" fill="var(--lamplit)"/><ellipse cx="932" cy="219" rx="70" ry="6" fill="var(--bulb)"/>
+<!-- counter -->
+<rect x="-1400" y="700" width="4400" height="46" fill="var(--top)"/><rect x="-1400" y="700" width="4400" height="5" fill="var(--topedge)"/><rect x="-1400" y="746" width="4400" height="12" fill="var(--topshade)"/>
+<rect x="-1400" y="758" width="4400" height="342" fill="var(--front)"/>
+<path d="M-1400 758H3000V772H-1400Z" fill="#000" opacity=".1"/>
+<path d="M-260 790V900M60 790V900M380 790V900M1220 790V900M1540 790V900M1860 790V900" stroke="var(--groove)" stroke-width="5"/>
+<path d="M28 812V846M92 812V846M1188 812V846M1572 812V846" stroke="var(--rod)" stroke-width="9" stroke-linecap="round"/>
+<path class="beam" d="M380 700H980L900 746H250Z" fill="var(--beam)"/>
+<!-- fruit bowl -->
+<g class="fruit"><ellipse cx="452" cy="712" rx="118" ry="9" fill="#000" opacity=".16"/><circle cx="420" cy="632" r="31" fill="#E07A2F"/><path d="M420 601A31 31 0 0 1 420 663C436 650 440 616 420 601Z" fill="#F09A4C"/><circle cx="478" cy="626" r="33" fill="#C8412F"/><path d="M478 593A33 33 0 0 1 478 659C496 644 500 612 478 593Z" fill="#DE5B45"/><path d="M478 594C478 584 484 578 492 576" stroke="#5B4028" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="526" cy="640" r="27" fill="#E07A2F"/><circle cx="450" cy="608" r="26" fill="#D9A62E"/><path d="M450 582A26 26 0 0 1 450 634C464 622 466 594 450 582Z" fill="#EEC04F"/><path d="M352 642H556C554 684 520 708 486 710H422C388 708 354 684 352 642Z" fill="var(--bowl)"/><path d="M500 642H556C554 684 520 708 486 710H468C492 694 502 668 500 642Z" fill="var(--bowllit)"/><path d="M356 660Q454 676 552 660" stroke="#D9483B" stroke-width="6" fill="none" opacity=".9"/></g>
+<!-- letter rack: folded paper and glasses -->
+<g><path d="M150 706L318 706L300 690H170Z" fill="var(--paper2)"/><path d="M158 697H310" stroke="#000" stroke-opacity=".16" stroke-width="2"/><path d="M186 682a17 15 0 1 0 34 0a17 15 0 1 0-34 0M238 682a17 15 0 1 0 34 0a17 15 0 1 0-34 0M220 680Q229 673 238 680M186 680L170 688M272 680L290 688" stroke="var(--specs)" stroke-width="4.5" fill="none" stroke-linecap="round"/></g>
+<!-- stand and shadow of her tablet -->
+<path d="M600 716H1184L1150 728H590Z" fill="#000" opacity=".18"/><path d="M800 690H980L1010 716H770Z" fill="var(--wood)"/><rect x="742" y="704" width="296" height="16" rx="5" fill="var(--woodlit)"/>
+<!-- mug -->
+<g><ellipse cx="1200" cy="716" rx="44" ry="6" fill="#000" opacity=".18"/><path d="M1234 650Q1262 650 1260 674Q1258 696 1230 694" stroke="var(--mug)" stroke-width="10" fill="none"/><path d="M1166 636H1238V700Q1238 715 1223 715H1181Q1166 715 1166 700Z" fill="var(--mug)"/><path d="M1214 636H1238V700Q1238 715 1223 715H1206Q1216 706 1214 690Z" fill="var(--muglit)"/><ellipse cx="1202" cy="637" rx="36" ry="6" fill="#4A2F22"/><path class="steam" d="M1190 618C1180 604 1200 596 1190 580M1212 618C1202 604 1222 596 1212 580" stroke="#fff" stroke-opacity=".55" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</svg>
+    <div class="tablet" id="tablet" role="group" aria-label="Her screen, a demonstration"><div class="screen">
+      <div class="now"><div class="hi" id="hi">Good morning, Mom</div><div class="day">Monday</div><div class="date">December 28</div><div class="time" id="time">9:15 AM, morning</div><ul class="plan" id="plan"><li class="next"><small>Next</small><b>10:30 AM</b><span>Hairdresser</span></li><li><b>2:00 PM</b><span>Sarah visits</span></li><li><b>6:30 PM</b><span>Dinner with Joan</span></li></ul><div class="ahead" id="ahead">Saturday, 3:00 PM: Anna comes to visit</div><div class="foot" id="foot">Today’s messages (1)</div></div>
+      <div class="pic"><img id="pic" src="img/kite.svg" alt="A picture from the family: a child flying a kite on a beach" width="800" height="640"><p id="cap">The kite at the beach</p></div>
+      <div class="ask" id="ask" hidden tabindex="-1"><div class="who"><span class="dot" id="dot" aria-hidden="true"></span><span id="who"></span></div><div class="words" id="words"></div><button type="button" id="saw">I saw it</button><div class="small" id="clock"></div><div class="thanks"><span class="tick" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="30" r="26"/><path d="M19 31l8 8 15-18"/></svg></span>Thank you<small id="told"></small></div></div>
+    </div></div>
+  </div></div>
+  <div class="seg" role="group" aria-label="Time of day in her kitchen" id="parts">
+    <button type="button" data-p="morning" aria-pressed="true">Morning</button><button type="button" data-p="afternoon" aria-pressed="false">Afternoon</button><button type="button" data-p="evening" aria-pressed="false">Evening</button><button type="button" data-p="night" aria-pressed="false">Night</button>
+  </div>
+  <div class="phone" id="phone" role="group" aria-label="Your phone, a demonstration">
+    <p class="try"><strong>Try it.</strong> Send her a message, then press “I saw it” on her screen.</p>
+    <p class="who2">Mom’s kitchen</p><p class="ok">On</p>
+    <label for="say">A few words for Mom</label>
+    <textarea id="say" rows="2" maxlength="120">Dan’s bringing lunch at noon. Love you!</textarea>
+    <button type="button" class="btn" id="send">Put it on her screen</button>
+    <button type="button" class="btn plain" id="remind">Remind her: trash goes out</button>
+    <ul id="sent"><li><div>Good morning, Mom!</div><span class="seen">Seen at 8:47 AM</span></li></ul>
+    <noscript><p class="nojs">The demonstration needs JavaScript. Without it, this is a picture of her screen and your phone.</p></noscript>
+  </div>
+  <p class="vh" id="live" aria-live="polite"></p>
+</div>
+</div>
+
+<p class="lead wrap">That’s the whole idea. You write, somebody presses “I saw it”, and your phone shows when.</p>
+
+<section class="monday" id="monday" aria-labelledby="h-monday">
+  <div class="wrap"><h2 id="h-monday">One ordinary Monday</h2></div>
+  <article class="t1"><div class="wrap row"><div class="art"><svg viewBox="0 0 560 380" aria-hidden="true"><rect width="560" height="380" fill="#F9DFA0"/><rect y="292" width="560" height="88" fill="#C98F5A"/><rect y="292" width="560" height="8" fill="#DDA873"/><rect x="338" y="34" width="172" height="150" rx="6" fill="#FFF9EC"/><rect x="350" y="46" width="148" height="126" fill="#FCEBC0"/><path d="M382 172a42 42 0 0 1 84 0Z" fill="#F0A53A"/><path d="M424 104v16M382 122l9 12M466 122l-9 12" stroke="#F0A53A" stroke-width="8" stroke-linecap="round"/><rect x="420" y="46" width="8" height="126" fill="#FFF9EC"/><path d="M320 22h60q6 96-46 172h-14ZM528 22h-60q-6 96 46 172h14Z" fill="#D9483B"/><path d="M348 22q4 90-24 160M500 22q-4 90 24 160" stroke="#B93A2B" stroke-width="5" fill="none"/>
+<rect x="0" y="120" width="22" height="196" rx="8" fill="#8A5A34"/><path d="M0 226H238Q262 226 262 250V318H0Z" fill="#fff"/><path d="M96 226H238Q262 226 262 250V318H70Z" fill="#2E7C86"/><path d="M96 226H150L118 318H70Z" fill="#8FCBC9"/><path d="M22 186h70q20 0 20 20t-20 20H22Z" fill="#FFF9EC"/><rect x="14" y="316" width="16" height="30" fill="#8A5A34"/><rect x="238" y="316" width="16" height="30" fill="#8A5A34"/>
+<path d="M300 348q4-26 34-24q26 2 40 24ZM384 348q4-26 34-24q26 2 40 24Z" fill="#E8694F"/><path d="M332 324q10 12 4 24M416 324q10 12 4 24" stroke="#fff" stroke-width="7" fill="none"/></svg></div><div><p class="at">7:40 AM</p><h3>She wakes, and the screen already knows</h3><p>Monday, December 28, morning. The weekday is in letters she can read from across the room, and the whole screen warms up with the light. Nobody had to press anything.</p></div></div></article>
+  <article class="t2"><div class="wrap row flip"><div class="art"><svg viewBox="0 0 560 380" aria-hidden="true"><rect width="560" height="380" fill="#BFE0E6"/><path d="M0 0H560V44H0Z" fill="#A9D2DB"/><path d="M392 0H560V120L476 164L392 120Z" fill="#DCEFF2"/><g><path d="M52 96L232 58L272 236L92 274Z" fill="#fff"/><path d="M76 118l104-22M82 146l130-28M88 174l84-18M94 202l130-28" stroke="#B9CBD1" stroke-width="8" stroke-linecap="round"/></g>
+<path d="M44 318L190 268L332 330L170 384Z" fill="#F4E3BE"/><path d="M96 296L206 262L268 322L150 354Z" fill="#C98B4B"/><path d="M96 296L206 262L206 244L96 278Z" fill="#E9B877"/><path d="M96 278L206 244L268 304L150 336Z" fill="#F2CF97"/><path d="M96 290L150 346L268 314" stroke="#6FA35E" stroke-width="10" fill="none" stroke-linejoin="round"/><path d="M98 297L150 354L268 322" stroke="#D9483B" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<g transform="rotate(9 410 210)"><rect x="330" y="72" width="166" height="288" rx="26" fill="#0B1719"/><rect x="342" y="84" width="142" height="264" rx="16" fill="#F7FAF9"/><rect x="356" y="104" width="76" height="12" rx="6" fill="#12323A"/><path d="M356 134H470Q476 134 476 140V206Q476 212 470 212H380L362 228V212Q356 212 356 206V140Q356 134 362 134Z" fill="#F6C453"/><path d="M370 154h92M370 172h78M370 190h50" stroke="#12323A" stroke-width="7" stroke-linecap="round"/><rect x="356" y="246" width="116" height="30" rx="8" fill="#12323A"/><rect x="386" y="257" width="56" height="8" rx="4" fill="#fff"/><path d="M356 298h70M356 318h96" stroke="#B9CBD1" stroke-width="7" stroke-linecap="round"/></g></svg></div><div><p class="at">12:15 PM</p><h3>You write to her on your lunch break</h3><p>Your words fill her screen with one big button, “I saw it” (OK on a TV remote). When it’s pressed, your phone changes from “On the screen, not pressed yet” to “Seen at 12:21 PM”. A message nobody presses leaves after seven days.</p></div></div></article>
+  <article class="t3"><div class="wrap row"><div class="art"><svg viewBox="0 0 560 380" aria-hidden="true"><rect width="560" height="380" fill="#EFA579"/><rect y="300" width="560" height="80" fill="#B8694A"/><rect y="300" width="560" height="8" fill="#D28662"/><rect x="196" y="36" width="190" height="272" fill="#FFF4DF"/><rect x="210" y="50" width="162" height="258" fill="#FFE1A8"/><path d="M210 212Q290 168 372 214V308H210Z" fill="#7FAE6B"/><path d="M256 308L282 214H300L346 308Z" fill="#E9D5AE"/>
+<path d="M210 50L118 26V332L210 308Z" fill="#1F6A73"/><path d="M194 66L136 50V166L194 170ZM194 192L136 190V300L194 288Z" fill="#2E8791"/><circle cx="196" cy="184" r="7" fill="#F6C453"/><path d="M210 308L118 332L142 380H400L372 308Z" fill="#FFE1A8" opacity=".55"/>
+<g><circle cx="291" cy="124" r="25" fill="#C98B62"/><path d="M264 128q-6-44 30-42q34 4 26 46q4 22-6 34q-2-34-10-48q-26 0-32 10q-2 18-2 34q-10-10-6-34Z" fill="#3B2620"/><path d="M252 180q38-34 78 0l12 92h-102Z" fill="#D9483B"/><path d="M306 160q14 6 24 20l12 92h-26Z" fill="#EE7360"/><path d="M262 270h22v40h-22ZM300 270h22v40h-22Z" fill="#35506B"/><path d="M256 186L236 236L262 250" stroke="#D9483B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M326 186L346 230L318 250" stroke="#EE7360" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M252 236H328V262Q290 274 252 262Z" fill="#F4E9D2"/><path d="M252 236Q290 214 328 236Z" fill="#E0A35A"/></g>
+<rect x="426" y="96" width="100" height="14" rx="7" fill="#7E3F2B"/><path d="M446 108v18M476 108v18M506 108v18" stroke="#7E3F2B" stroke-width="7" stroke-linecap="round"/><path d="M430 126h34l14 116h-62Z" fill="#35506B"/><path d="M492 124q28-4 30 22l-8 60h-26Z" fill="#F6C453"/><rect x="420" y="296" width="112" height="14" rx="4" fill="#7E3F2B"/><path d="M430 310v36M520 310v36" stroke="#7E3F2B" stroke-width="10"/><path d="M96 380L88 344h44l-6 36Z" fill="#D9483B" opacity="0"/></svg></div><div><p class="at">2:00 PM</p><h3>Sarah visits, and it isn’t a surprise</h3><p>The visit has been in today’s plan since breakfast. What’s next stays in view, and what’s over fades back. Your sister can add to the plan too, from her own phone.</p></div></div></article>
+  <article class="t4"><div class="wrap row flip"><div class="art"><svg viewBox="0 0 560 380" aria-hidden="true"><rect width="560" height="380" fill="#4B3B6B"/><rect y="150" width="560" height="120" fill="#7A4F7C"/><circle cx="452" cy="74" r="30" fill="#FFF1D0"/><circle cx="440" cy="68" r="28" fill="#4B3B6B"/><g fill="#FFF1D0"><circle cx="70" cy="48" r="3"/><circle cx="330" cy="40" r="3"/><circle cx="378" cy="104" r="2.4"/><circle cx="520" cy="120" r="2.6"/></g>
+<path d="M36 142L158 62L280 142V286H36Z" fill="#2E2647"/><path d="M20 146L158 54L296 146" stroke="#1F1A35" stroke-width="16" fill="none" stroke-linejoin="round"/><rect x="70" y="168" width="62" height="56" fill="#FFD36B"/><path d="M101 168v56M70 196h62" stroke="#2E2647" stroke-width="6"/><rect x="184" y="172" width="54" height="114" fill="#8C4A3C"/><circle cx="228" cy="232" r="4" fill="#FFD36B"/><path d="M184 164a27 27 0 0 1 54 0Z" fill="#FFD36B"/>
+<path d="M0 282H560V322H0Z" fill="#3A3157"/><path d="M0 318H560V380H0Z" fill="#241F3B"/><rect y="314" width="560" height="9" fill="#8A7BA6"/><path d="M160 282H262L300 314H130Z" fill="#8A7BA6"/>
+<g><ellipse cx="414" cy="322" rx="72" ry="9" fill="#15112A"/><path d="M358 172H470L458 310Q457 318 449 318H379Q371 318 370 310Z" fill="#2E7C62"/><path d="M432 172H470L458 310Q457 318 449 318H424Q434 250 432 172Z" fill="#3E9A7B"/><path d="M346 152Q414 128 482 152V170Q482 176 476 176H352Q346 176 346 170Z" fill="#3E9A7B"/><path d="M346 160H482V170Q482 176 476 176H352Q346 176 346 170Z" fill="#266A53"/><path d="M386 204v82M414 204v82M442 204v82" stroke="#266A53" stroke-width="6" stroke-linecap="round"/><circle cx="382" cy="314" r="14" fill="#15112A"/><circle cx="382" cy="314" r="5" fill="#8A7BA6"/></g>
+<path d="M516 238v80" stroke="#8A7BA6" stroke-width="10"/><path d="M488 204q0-20 20-20h32q20 0 20 20v36h-72Z" fill="#D9483B"/><path d="M488 204q0-20 20-20t20 20v36h-40Z" fill="#B93A2B"/></svg></div><div><p class="at">7:15 PM</p><h3>The trash goes out without a phone call</h3><p>You set that reminder once, for every Monday. It stays up for three hours. If nobody has pressed it after half an hour, your phone says “Not pressed yet”, and you can call about something nicer.</p></div></div></article>
+</section>
+
+<section class="band real" id="app" aria-labelledby="h-real"><div class="wrap">
+  <h2 id="h-real">The app itself</h2>
+  <p class="measure">The film and the pictures show the app as it runs today, on a tablet and a phone. The names, the plan and the photos are made up.</p>
+  <figure class="film">
+    <video controls playsinline preload="none" poster="img/film.jpg" width="1920" height="1080" aria-label="Daygreet in 30 seconds: Emma writes a few words on her phone, they fill her mother’s tablet, “I saw it” is pressed there, and the phone shows “Seen at 9:12 AM”">
+      <source src="img/daygreet.mp4" type="video/mp4">
+    </video>
+    <figcaption>30 seconds, with music. The words are on the screen. The app’s screens are real recordings, shortened; the rooms and the tablet on its stand are computer-made.</figcaption>
+  </figure>
+  <div class="shots">
+    <figure class="wide"><img src="img/app-screen.jpg" width="1400" height="788" loading="lazy" alt="Her tablet in the afternoon: Tuesday, June 8, 2:05 PM. Next, at 4:00 PM, Water the tomatoes. Beside it a photo of a garden gate."><figcaption><strong>Her screen</strong> says what comes next. What’s over fades, and one line looks ahead to tomorrow or the next visit.</figcaption></figure>
+    <figure class="wide"><img src="img/app-message.jpg" width="1400" height="788" loading="lazy" alt="A message filling her tablet: From Emma. Good morning, Mom! Carol is coming for lunch today. Under it a large red button, I saw it."><figcaption><strong>A message</strong> takes the whole screen, with one button to press.</figcaption></figure>
+    <figure><img src="img/app-phone.jpg" width="640" height="1422" loading="lazy" alt="Emma’s phone: Mom’s screen is on, and under the message it says Seen at 9:12 AM."><figcaption><strong>Your phone</strong> shows the time there, today’s list and when “I saw it” was pressed.</figcaption></figure>
+    <figure><img src="img/app-week.jpg" width="640" height="1422" loading="lazy" alt="Further down on Emma’s phone: the week ahead, with the groceries on Wednesday, the tomatoes on Friday and Anna’s visit on Saturday."><figcaption><strong>The week ahead</strong> stands under today, day by day.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band setup" id="setup" aria-labelledby="h-setup"><div class="wrap">
+  <h2 id="h-setup">Set it up on one visit</h2>
+  <p class="measure">Allow about fifteen minutes. You both need to be there, in her home, with her Wi-Fi password. After that visit there’s nothing for her to sign in to, charge or learn.</p>
+  <ol class="steps">
+    <li><h3>Open it on her screen</h3><p>Install Daygreet on her TV or a tablet that stays plugged in. It asks for the Wi-Fi, whose screen it is and whether its clock is right. That takes about two minutes. Then it shows a code.</p></li>
+    <li><h3>Point your phone at the code</h3><p>Do this on her Wi-Fi. Your phone now looks after that screen. Let a brother or a neighbor in the same way, each with a code of their own.</p></li>
+    <li><h3>Ask her</h3><p>Before anything is sent, the app asks: does she know what the screen shows, and that you can see when “I saw it” was pressed? Does she agree? Read it together.</p></li>
+    <li><h3>Send the first one together</h3><p>Write a few words and let her press “I saw it” once while you’re beside her. Then go home. With the subscription, you do the rest from your house.</p></li>
+  </ol>
+  <p class="bring"><strong>Bring</strong> a stand for the tablet, a charger that can stay plugged in, and her Wi-Fi password.</p>
+  <dl class="works">
+    <div><dt>Her screen can be</dt><dd>A TV with Android TV or Google TV, an Android tablet, even an old one (Android 7 or later), or an Amazon Fire tablet. iPad and Apple TV versions are built and in testing.</dd></div>
+    <div><dt>Your phone can be</dt><dd>An Android phone or an iPhone. Both are in testing; neither is in a store yet.</dd></div>
+    <div><dt>She needs</dt><dd>Wi-Fi and a plug. No smartphone, no email address, no password.</dd></div>
+  </dl>
+  <p class="soft note">A tablet on the counter is the better screen for most homes: a TV shows the day only while Daygreet is open. Nothing is in a store yet.</p>
+</div></section>
+
+<section class="band fit" id="fit" aria-labelledby="h-fit"><div class="wrap">
+  <h2 id="h-fit">Who it’s for, and who it isn’t</h2>
+  <div class="pair">
+    <div><h3>It suits</h3><ul>
+      <li>A parent who still reads, and still looks at a clock or a calendar to find the day.</li>
+      <li>A son or daughter in another home who already calls, and would like to say something small in between.</li>
+      <li>A home with Wi-Fi and a TV or tablet that can stay on.</li>
+      <li>A family where she has said yes. It’s her home and her screen.</li>
+    </ul></div>
+    <div><h3>It doesn’t suit</h3><ul>
+      <li>Someone who no longer reads, or no longer looks at a clock. A day screen helps while those habits last, and not after.</li>
+      <li>Someone who may need help in a hurry. It can’t see her, hear her or call anyone.</li>
+      <li>Keeping an eye on her. It shows you a button press and whether the screen is on, nothing else.</li>
+      <li>A home without Wi-Fi.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band limits" id="limits" aria-labelledby="h-limits"><div class="wrap">
+  <h2 id="h-limits">What it won’t do</h2>
+  <p class="measure">You’re deciding how much to lean on this, so read the limits before the price.</p>
+  <dl class="rows">
+    <div><dt>It can’t call for help</dt><dd>Daygreet is not an alarm, a fall detector or an emergency service. If she may need help quickly, she needs something made for that.</dd></div>
+    <div><dt>Don’t trust medicine to it</dt><dd>A screen can be off, offline or in another room. Never let a reminder here be the only thing between her and a missed dose.</dd></div>
+    <div><dt>It can’t interrupt a show</dt><dd>On a TV, it shows while Daygreet is open. It can’t pop up over another channel, so a tablet on the counter suits some homes better.</dd></div>
+    <div><dt>“Not pressed” isn’t “not well”</dt><dd>It only means nobody pressed the button. Call her.</dd></div>
+    <div><dt>It won’t ring your phone</dt><dd>In this version your phone gets no notification. You see “Seen at 9:12 AM” when you open the app. A notification would tell Apple or Google when she pressed, so there is none.</dd></div>
+    <div><dt>She can’t write back</dt><dd>There is one button on her screen. For an answer, call her.</dd></div>
+  </dl>
+</div></section>
+
+<section class="band private" id="privacy" aria-labelledby="h-private"><div class="wrap">
+  <h2 id="h-private">Between your house and hers, nobody else can read it</h2>
+  <svg class="houses" viewBox="0 0 1200 330" role="img" aria-label="Your phone in one house and her screen in another. What travels between them is locked."><rect y="286" width="1200" height="44" fill="#1C4650"/>
+<path d="M0 286Q300 214 600 262T1200 240V286Z" fill="#17404A"/>
+<g><path d="M92 150L212 66L332 150V286H92Z" fill="#E8694F"/><path d="M272 108L332 150V286H272Z" fill="#F08A6C"/><path d="M72 156L212 58L352 156" stroke="#0C262D" stroke-width="16" fill="none" stroke-linejoin="round" stroke-linecap="round"/><rect x="276" y="62" width="26" height="46" fill="#B9452F"/><rect x="118" y="176" width="70" height="60" rx="3" fill="#FFD98A"/><path d="M153 176v60M118 206h70" stroke="#B9452F" stroke-width="6"/><rect x="230" y="176" width="66" height="110" rx="3" fill="#0C262D"/><rect x="244" y="190" width="38" height="70" rx="7" fill="#F7FAF9"/><path d="M251 204h24v14h-16l-6 6v-6h-2Z" fill="#F6C453"/><path d="M251 236h24M251 246h16" stroke="#8FA7AD" stroke-width="4" stroke-linecap="round"/></g>
+<g><path d="M848 142L988 52L1128 142V286H848Z" fill="#F6C453"/><path d="M1064 101L1128 142V286H1064Z" fill="#FFDB83"/><path d="M826 150L988 44L1150 150" stroke="#0C262D" stroke-width="16" fill="none" stroke-linejoin="round" stroke-linecap="round"/><rect x="1060" y="46" width="28" height="48" fill="#C79324"/><rect x="872" y="160" width="146" height="92" rx="7" fill="#0C262D"/><rect x="880" y="168" width="130" height="76" rx="3" fill="#FFF3CC"/><path d="M892 188h62M892 204h40" stroke="#12323A" stroke-width="8" stroke-linecap="round"/><path d="M892 226h50" stroke="#8C9A86" stroke-width="5" stroke-linecap="round"/><path d="M964 168h46v76h-46Z" fill="#8FCBE0"/><path d="M964 226l18-20l28 24v14h-46Z" fill="#6FA35E"/><rect x="1044" y="180" width="54" height="106" rx="3" fill="#A33A2B"/><circle cx="1054" cy="236" r="4.5" fill="#F6C453"/></g>
+<path d="M366 178Q600 20 822 172" stroke="#F6C453" stroke-width="5" stroke-dasharray="3 17" stroke-linecap="round" fill="none"/>
+<g transform="translate(600 98)"><rect x="-66" y="-44" width="132" height="92" rx="9" fill="#FFF6DD"/><path d="M-66-32L0 18L66-32" fill="none" stroke="#C9B98C" stroke-width="6" stroke-linejoin="round"/><path d="M-15 8v-10a15 15 0 0 1 30 0v10" stroke="#12323A" stroke-width="7" fill="none"/><rect x="-24" y="4" width="48" height="37" rx="7" fill="#12323A"/><circle cy="19" r="5" fill="#F6C453"/><rect x="-2.5" y="19" width="5" height="12" rx="2.5" fill="#F6C453"/></g></svg>
+  <div class="three">
+    <p><strong>Locked on your phone, opened on her screen.</strong> The service that carries your messages, plans and photos has no key to them. Neither do I.</p>
+    <p><strong>It doesn’t watch her.</strong> No camera view, no microphone, no report on what she does. You see which notes were pressed and whether the screen is on.</p>
+    <p><strong>It’s still her screen.</strong> Set-up asks whether she knows and agrees. She can take off any photo, any note and any person, from the menu on it. There are no ads, no tracking and no accounts.</p>
+  </div>
+  <p><a href="privacy.html">Read the privacy policy</a></p>
+</div></section>
+
+<section class="band price" id="price" aria-labelledby="h-price"><div class="wrap">
+  <h2 id="h-price">Free in her house. Paid from yours.</h2>
+  <p class="whole">The whole price: nothing while your phone is on her Wi-Fi. To reach her screen from your own home, US$5.99 a month or US$49 a year, for the whole family and up to three screens, after 14 days free. There is no box to buy and nothing else to pay.</p>
+  <div class="scroll"><table>
+    <thead><tr><td></td><th scope="col"><span class="big">$0</span>On her Wi-Fi</th><th scope="col"><span class="big">US$5.99 a month</span>From anywhere, or US$49 a year</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A box to buy</th><td>None</td><td>None. It runs on a TV or tablet you already have</td></tr>
+      <tr><th scope="row">Messages, reminders, plan and photos</th><td>All of it</td><td>All of it</td></tr>
+      <tr><th scope="row">Works from your own home</th><td>No</td><td>Yes</td></tr>
+      <tr><th scope="row">Who pays</th><td>Nobody</td><td>One person, for the whole family. Everyone you let in is included</td></tr>
+      <tr><th scope="row">Screens</th><td>Each on its own Wi-Fi</td><td>Up to three</td></tr>
+      <tr><th scope="row">Trying it</th><td>As long as you like</td><td>14 days free. Cancel before they end and you pay nothing. After that it renews until you cancel</td></tr>
+      <tr><th scope="row">If you stop paying</th><td>Nothing to stop</td><td>It runs to the end of the time you paid for, then goes back to the free version</td></tr>
+    </tbody>
+  </table></div>
+  <p class="soon">Prices are in US dollars and differ by country. The app shows yours before you buy.</p>
+  <p class="soon"><strong>Not in the stores yet.</strong> The Android, Fire tablet, iPhone, iPad and Apple TV versions are being tested now. It’s coming to Google Play, the Amazon Appstore and Apple’s App Store.</p>
+  <p class="soon"><a class="btn" href="mailto:daygreet@sundrywright.com?subject=Daygreet%3A%20tell%20me%20when%20it%E2%80%99s%20out">Tell me when it’s out</a></p>
+</div></section>
+
+<section class="band maker" aria-labelledby="h-maker"><div class="wrap two">
+  <div><h2 id="h-maker">One developer, and an address that answers</h2>
+  <p class="measure">I’m Nick. I make Daygreet on my own, not as part of a care company, and I don’t sell anything about your family to anyone. When you write, the person who reads it is me.</p>
+  <p class="measure">If Daygreet ever has to close, the app and this page will say so at least 60 days ahead. That’s in the <a href="terms.html">terms</a>, not only here.</p></div>
+  <div class="talk" id="talk"><h3>Do you look after a parent from another home?</h3>
+  <p>Before the app comes out, I’d like to hear from ten people who do. It’s a 20-minute call about how you manage now, with nothing to buy.</p>
+  <p><a class="btn" href="mailto:daygreet@sundrywright.com?subject=Daygreet%3A%20I%20can%20talk">Email me to set up a time</a></p>
+  <p class="soft">Please leave out your parent’s name and any medical details.</p></div>
+</div></section>
+
+<section class="band ask2" id="questions" aria-labelledby="h-ask"><div class="wrap">
+  <h2 id="h-ask">Questions families ask</h2>
+  <div class="qs">
+  <details><summary>Does she need a smartphone, an email address or an account?</summary><p>No. She needs Wi-Fi, a plug and the screen. Nobody makes an account, not even you: your phone is let in by a code that her screen shows.</p></details>
+  <details><summary>Will my phone ring when it’s pressed?</summary><p>No, not in this version. Open Daygreet and the list shows “Seen at 9:12 AM”. A notification would have to travel through Apple or Google and would tell them when she pressed, so there is none yet.</p></details>
+  <details><summary>How fast does a message arrive?</summary><p>At once on the same Wi-Fi. From somewhere else, words arrive within a minute or two and photos within a few minutes, while her screen is on and online.</p></details>
+  <details><summary>What happens when her Wi-Fi is down?</summary><p>The day, the plan, the reminders and the photos already there keep showing. New ones arrive when it’s back, and your phone says when the screen was last heard from, for example “Last heard from 9:40 this morning”. If it’s your own phone that has no connection, the message waits as “On its way” and goes by itself. If it hasn’t gone within an hour it says “Not sent”, and you can send it again.</p></details>
+  <details><summary>Can my brother send too?</summary><p>Yes. Every phone gets a code of its own, from her screen or from a helper’s phone, and a code works once. A helper can change the plan, the reminders and the settings. Someone who only sends can add photos and messages, and sees only their own. One subscription covers everyone you let in; they pay nothing.</p></details>
+  <details><summary>Can she answer?</summary><p>No. Her screen has one button, “I saw it”. It tells you the button was pressed, not who pressed it or what happened next. For an answer, call her.</p></details>
+  <details><summary>Should I tell her what it does?</summary><p>Yes. Set it up only if she agrees, or if you’re entitled to decide for her. Tell her who can send to it, and that you’ll see when the button is pressed. The app asks you this during set-up, and she can take anything and anyone off the screen herself.</p></details>
+  <details><summary>What do you know about us?</summary><p>Nothing you write. Messages, plans, photos and names are locked on your phone and opened only on her screen and by the people it let in. On her own Wi-Fi nothing passes through me at all. From anywhere, the service that carries them holds random numbers that stand for the screen and each person, how much is stored and when the screen last asked, and, if you subscribe, the store’s record of the subscription, without your name or card. While the screen is on, the service also knows that it is connected right now; it does not write that down. Cloudflare, which runs that service for me, sees the internet address (IP) of each device that uses it, as every web service does; the service doesn’t store it. There are no accounts, ads or analytics. The <a href="privacy.html">privacy policy</a> has all of it.</p></details>
+  <details><summary>How do I stop?</summary><p>Cancel the subscription in the store you bought it from. It runs to the end of the time you paid for, and then Daygreet goes back to working on her Wi-Fi only. “Turn off remote updates” in the screen’s settings deletes what the service holds for it. To take Daygreet off her tablet, choose “Stop using this as the screen” in its menu: everything on it is removed. <a href="delete.html">Deleting data</a> has the steps.</p></details>
+  <details><summary>Is it a dementia clock?</summary><p>It shows what those clocks show: the day, the date, the part of the day and what’s planned. Some families will use it that way. It is not a medical device, it makes no health claims, and it doesn’t treat or slow anything.</p></details>
+  <details><summary>We live in different time zones. Whose clock counts?</summary><p>Hers. A reminder for 9:00 comes up at nine o’clock on her wall, wherever you are.</p></details>
+  </div>
+  <p>Something else? <a href="support.html">See the help page</a> or <a href="mailto:daygreet@sundrywright.com?subject=Daygreet">write to me</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="cols"><a class="brand" href="./"><svg role="img" aria-label="Daygreet" viewBox="0 0 1390 318"><g transform="translate(-47 -107)"><path d="M136 334A120 120 0 0 1 376 334A20 20 0 0 1 356 354H206L152 412C146 418 136 414 136 405Z" fill="#F6C453"/><path d="M107.1 267.7L68.7 250.6M167.2 197.3L144.3 162.1M256.0 171.0L256.0 129.0M344.8 197.3L367.7 162.1M404.9 267.7L443.3 250.6" fill="none" stroke="#F6C453" stroke-width="42" stroke-linecap="round"/></g><g fill="#FFFFFF"><path transform="translate(462.0 247) scale(0.22600 -0.22600)" d="M60.1 0V668H273Q358.4 668 428.8 650.1Q499.1 632.2 550 592.8Q600.8 553.4 628.3 489.8Q655.9 426.2 655.9 334.2Q655.9 240.6 628.1 176.5Q600.2 112.4 548.8 73.5Q497.4 34.6 427.6 17.3Q357.9 0 273 0ZM206.1 122.9H275.1Q324.6 122.9 366.7 131.6Q408.9 140.2 439.8 162.8Q470.8 185.3 488.1 226.9Q505.4 268.4 505.4 334.2Q505.4 399.8 488.1 441.6Q470.8 483.5 439.4 506.4Q408.1 529.4 366.3 538.1Q324.6 546.8 275.1 546.8H206.1Z"/><path transform="translate(613.4 247) scale(0.22600 -0.22600)" d="M195.9 -12Q148.9 -12 109.8 5.7Q70.7 23.4 47.6 55.7Q24.5 88.1 24.5 133.1Q24.5 192.1 65.9 228.1Q107.3 264.1 183 283.7Q258.7 303.2 359.8 310.8V325.5Q359.8 369.6 336 391.1Q312.1 412.6 266.9 412.6Q233.1 412.6 208.6 397Q184.1 381.4 176.1 350.3L56.9 392.1Q80.1 443.4 136.5 476.2Q192.9 508.9 272.9 508.9Q379.9 508.9 436.3 461.4Q492.6 413.9 492.6 303V192.7Q492.6 159 494.7 122.7Q496.8 86.3 500.9 54.3Q505 22.4 509.8 0H380.8L362.4 61.5Q335.8 22.9 293.4 5.4Q251.1 -12 195.9 -12ZM245.7 85.1Q278.4 85.1 304.3 95.8Q330.2 106.6 345 132.6Q359.8 158.6 359.8 204V225.1Q269.4 218.4 219.5 200.3Q169.5 182.2 169.5 142.4Q169.5 116.5 190.7 100.8Q211.9 85.1 245.7 85.1Z"/><path transform="translate(734.1 247) scale(0.22600 -0.22600)" d="M65.7 -162V-58.8H101.8Q131.8 -58.8 148.5 -55.8Q165.2 -52.8 175.4 -42.6Q185.6 -32.4 192.9 -11.3L197.9 2.2L10 496H159.7L262.3 173.1L361.6 496H511.3L324.3 -4.1Q307.2 -49.8 290.4 -80.5Q273.6 -111.1 251.8 -129.2Q230.1 -147.2 198.9 -154.6Q167.7 -162 122.5 -162Z"/><path transform="translate(847.8 247) scale(0.22600 -0.22600)" d="M292.3 -200.9Q251.5 -200.9 209.9 -190.7Q168.2 -180.4 132.9 -155.2Q97.5 -130 76.4 -87.4L190.9 -39.6Q204.3 -63.7 230.1 -78.8Q255.9 -93.8 296.7 -93.8Q323.1 -93.8 346.7 -84.6Q370.2 -75.3 385.1 -52.6Q399.9 -29.9 399.9 9V95.6Q369.6 55.8 328.8 36.1Q287.9 16.3 242.8 16.3Q188.6 16.3 139.8 45.2Q90.9 74.1 60.2 128.4Q29.5 182.7 29.5 258.4Q29.5 344.1 60.2 399.5Q90.9 454.9 138.9 482.3Q186.9 509.7 238.7 509.7Q287.9 509.7 330.4 488.2Q372.9 466.7 399.9 426.1L420.5 496H538.4V31.6Q538.4 -49.9 507.7 -101.3Q477.1 -152.7 421.7 -176.8Q366.2 -200.9 292.3 -200.9ZM290.6 125.3Q322.1 125.3 347.9 138Q373.7 150.7 389.5 180.8Q405.4 210.9 405.4 261.7Q405.4 313.3 389.5 343.4Q373.7 373.4 347.9 386.5Q322.1 399.5 290.6 399.5Q242.6 399.5 208.7 366.6Q174.9 333.7 174.9 264.9Q174.9 195.4 208.7 160.3Q242.6 125.3 290.6 125.3Z"/><path transform="translate(977.7 247) scale(0.22600 -0.22600)" d="M56.6 0V496H165.5L192.5 404.8Q208.9 442.9 231.9 466.2Q255 489.6 286.1 500Q317.1 510.5 355.7 508.9V369.1Q301.5 374.8 266.1 363Q230.6 351.3 213.2 321.7Q195.8 292 195.8 243.1V0Z"/><path transform="translate(1058.6 247) scale(0.22600 -0.22600)" d="M296.1 -12Q216.4 -12 156.3 20.1Q96.2 52.1 62.9 111Q29.5 169.9 29.5 250.2Q29.5 329.2 65.2 387.2Q100.8 445.1 160.2 477Q219.6 508.9 290.8 508.9Q351.4 508.9 399.7 486.6Q447.9 464.3 481.1 424Q514.2 383.7 529.8 329.2Q545.3 274.8 540.5 211.2H167.1Q172.7 180.1 185.1 158.6Q197.6 137.2 214.9 123.7Q232.2 110.1 252.4 103.9Q272.6 97.7 292.8 97.7Q329.1 97.7 355.2 108.8Q381.2 119.9 395.8 137L509.3 96.7Q472.6 42.4 415.7 15.2Q358.7 -12 296.1 -12ZM166.4 298.5H409.3Q407.6 331.1 392.2 354.5Q376.7 378 351.7 390.8Q326.7 403.6 294.1 403.6Q265.1 403.6 238.3 393.4Q211.5 383.3 192.9 360.5Q174.2 337.7 166.4 298.5Z"/><path transform="translate(1181.8 247) scale(0.22600 -0.22600)" d="M296.1 -12Q216.4 -12 156.3 20.1Q96.2 52.1 62.9 111Q29.5 169.9 29.5 250.2Q29.5 329.2 65.2 387.2Q100.8 445.1 160.2 477Q219.6 508.9 290.8 508.9Q351.4 508.9 399.7 486.6Q447.9 464.3 481.1 424Q514.2 383.7 529.8 329.2Q545.3 274.8 540.5 211.2H167.1Q172.7 180.1 185.1 158.6Q197.6 137.2 214.9 123.7Q232.2 110.1 252.4 103.9Q272.6 97.7 292.8 97.7Q329.1 97.7 355.2 108.8Q381.2 119.9 395.8 137L509.3 96.7Q472.6 42.4 415.7 15.2Q358.7 -12 296.1 -12ZM166.4 298.5H409.3Q407.6 331.1 392.2 354.5Q376.7 378 351.7 390.8Q326.7 403.6 294.1 403.6Q265.1 403.6 238.3 393.4Q211.5 383.3 192.9 360.5Q174.2 337.7 166.4 298.5Z"/><path transform="translate(1305.0 247) scale(0.22600 -0.22600)" d="M249.4 0Q191.1 0 157 10.3Q123 20.6 108.6 50.5Q94.3 80.3 94.3 137V389.2H11.9V496H94.3V620H233.5V496H340.6V389.2H233.5V172.1Q233.5 135.8 246.2 125.2Q259 114.6 295.1 114.6H340.6V0Z"/></g></svg></a><nav aria-label="More"><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="delete.html">Delete data</a><a href="mailto:daygreet@sundrywright.com?subject=Daygreet">daygreet@sundrywright.com</a></nav></div>
+<p>Daygreet is not a medical device, an alarm or an emergency service. The people named here are made up, and so are the photos; the drawings were made for Daygreet. The letters are Atkinson Hyperlegible, made for readers with low vision.</p></div></footer>
+<script src="demo.js"></script>
+</body>
+</html>
